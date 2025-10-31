@@ -1,0 +1,34 @@
+# Core FastAPI dependencies
+fastapi
+uvicorn[standard]
+pydantic
+
+# Request handling
+python-multipart
+
+# Environment configuration
+python-dotenv
+
+# For real ML model training and inference
+lightgbm
+scikit-learn  
+shap
+numpy
+pandas
+
+# Development and testing
+pytest
+pytest-asyncio
+httpx
+
+# Visualization for SHAP plots
+matplotlib
+seaborn
+
+# PDF Report Generation
+reportlab
+markdown2
+
+# Optional: For future data generation
+# faker
+# jupyter

@@ -1,0 +1,308 @@
+{
+  "calibration_data": [
+    {
+      "slider_risk": 0,
+      "model_default_prob": 0.105236370763096,
+      "model_default_pct": 10.5236370763096,
+      "approval_decision": "APPROVED",
+      "risk_category": "LOW_RISK",
+      "loan_amount": 44166,
+      "interest_rate": 15.0
+    },
+    {
+      "slider_risk": 5,
+      "model_default_prob": 0.105236370763096,
+      "model_default_pct": 10.5236370763096,
+      "approval_decision": "APPROVED",
+      "risk_category": "LOW_RISK",
+      "loan_amount": 43017,
+      "interest_rate": 15.0
+    },
+    {
+      "slider_risk": 10,
+      "model_default_prob": 0.14281854606291688,
+      "model_default_pct": 14.281854606291688,
+      "approval_decision": "APPROVED",
+      "risk_category": "LOW_RISK",
+      "loan_amount": 41751,
+      "interest_rate": 15.0
+    },
+    {
+      "slider_risk": 15,
+      "model_default_prob": 0.14281854606291688,
+      "model_default_pct": 14.281854606291688,
+      "approval_decision": "APPROVED",
+      "risk_category": "LOW_RISK",
+      "loan_amount": 40602,
+      "interest_rate": 15.0
+    },
+    {
+      "slider_risk": 21,
+      "model_default_prob": 0.1451232298162164,
+      "model_default_pct": 14.51232298162164,
+      "approval_decision": "APPROVED",
+      "risk_category": "LOW_RISK",
+      "loan_amount": 39176,
+      "interest_rate": 15.0
+    },
+    {
+      "slider_risk": 26,
+      "model_default_prob": 0.16463160367325447,
+      "model_default_pct": 16.463160367325447,
+      "approval_decision": "APPROVED",
+      "risk_category": "LOW_RISK",
+      "loan_amount": 38027,
+      "interest_rate": 15.0
+    },
+    {
+      "slider_risk": 31,
+      "model_default_prob": 0.1721720545547465,
+      "model_default_pct": 17.217205455474648,
+      "approval_decision": "APPROVED",
+      "risk_category": "LOW_RISK",
+      "loan_amount": 36878,
+      "interest_rate": 15.0
+    },
+    {
+      "slider_risk": 36,
+      "model_default_prob": 0.1721720545547465,
+      "model_default_pct": 17.217205455474648,
+      "approval_decision": "APPROVED",
+      "risk_category": "LOW_RISK",
+      "loan_amount": 35729,
+      "interest_rate": 15.0
+    },
+    {
+      "slider_risk": 42,
+      "model_default_prob": 0.28053445332606686,
+      "model_default_pct": 28.053445332606685,
+      "approval_decision": "MANUAL_REVIEW",
+      "risk_category": "MEDIUM_RISK",
+      "loan_amount": 16030,
+      "interest_rate": 22.0
+    },
+    {
+      "slider_risk": 47,
+      "model_default_prob": 0.2809646926301357,
+      "model_default_pct": 28.096469263013567,
+      "approval_decision": "MANUAL_REVIEW",
+      "risk_category": "MEDIUM_RISK",
+      "loan_amount": 15307,
+      "interest_rate": 22.0
+    },
+    {
+      "slider_risk": 52,
+      "model_default_prob": 0.28266298284134184,
+      "model_default_pct": 28.266298284134184,
+      "approval_decision": "MANUAL_REVIEW",
+      "risk_category": "MEDIUM_RISK",
+      "loan_amount": 14650,
+      "interest_rate": 22.0
+    },
+    {
+      "slider_risk": 57,
+      "model_default_prob": 0.33549698883988077,
+      "model_default_pct": 33.54969888398808,
+      "approval_decision": "MANUAL_REVIEW",
+      "risk_category": "MEDIUM_RISK",
+      "loan_amount": 13994,
+      "interest_rate": 22.0
+    },
+    {
+      "slider_risk": 63,
+      "model_default_prob": 0.34867800352624045,
+      "model_default_pct": 34.867800352624045,
+      "approval_decision": "MANUAL_REVIEW",
+      "risk_category": "MEDIUM_RISK",
+      "loan_amount": 13179,
+      "interest_rate": 22.0
+    },
+    {
+      "slider_risk": 68,
+      "model_default_prob": 0.40251712777565574,
+      "model_default_pct": 40.25171277756557,
+      "approval_decision": "MANUAL_REVIEW",
+      "risk_category": "MEDIUM_RISK",
+      "loan_amount": 12522,
+      "interest_rate": 22.0
+    },
+    {
+      "slider_risk": 73,
+      "model_default_prob": 0.6502216176340112,
+      "model_default_pct": 65.02216176340112,
+      "approval_decision": "DENIED",
+      "risk_category": "HIGH_RISK",
+      "loan_amount": 4089,
+      "interest_rate": 28.0
+    },
+    {
+      "slider_risk": 78,
+      "model_default_prob": 0.6627920504143944,
+      "model_default_pct": 66.27920504143944,
+      "approval_decision": "DENIED",
+      "risk_category": "HIGH_RISK",
+      "loan_amount": 3764,
+      "interest_rate": 28.0
+    },
+    {
+      "slider_risk": 84,
+      "model_default_prob": 0.6633885739849306,
+      "model_default_pct": 66.33885739849306,
+      "approval_decision": "DENIED",
+      "risk_category": "HIGH_RISK",
+      "loan_amount": 3397,
+      "interest_rate": 28.0
+    },
+    {
+      "slider_risk": 89,
+      "model_default_prob": 0.7168123424520485,
+      "model_default_pct": 71.68123424520485,
+      "approval_decision": "DENIED",
+      "risk_category": "HIGH_RISK",
+      "loan_amount": 3102,
+      "interest_rate": 28.0
+    },
+    {
+      "slider_risk": 94,
+      "model_default_prob": 0.8367515651713935,
+      "model_default_pct": 83.67515651713934,
+      "approval_decision": "DENIED",
+      "risk_category": "HIGH_RISK",
+      "loan_amount": 2806,
+      "interest_rate": 28.0
+    },
+    {
+      "slider_risk": 100,
+      "model_default_prob": 0.8378887957888979,
+      "model_default_pct": 83.78887957888979,
+      "approval_decision": "DENIED",
+      "risk_category": "HIGH_RISK",
+      "loan_amount": 2440,
+      "interest_rate": 28.0
+    }
+  ],
+  "calibration_map": {
+    "0": {
+      "expected_default_prob": 0.105236370763096,
+      "expected_default_pct": 10.5236370763096,
+      "expected_decision": "APPROVED",
+      "expected_risk_category": "LOW_RISK"
+    },
+    "5": {
+      "expected_default_prob": 0.105236370763096,
+      "expected_default_pct": 10.5236370763096,
+      "expected_decision": "APPROVED",
+      "expected_risk_category": "LOW_RISK"
+    },
+    "10": {
+      "expected_default_prob": 0.14281854606291688,
+      "expected_default_pct": 14.281854606291688,
+      "expected_decision": "APPROVED",
+      "expected_risk_category": "LOW_RISK"
+    },
+    "15": {
+      "expected_default_prob": 0.14281854606291688,
+      "expected_default_pct": 14.281854606291688,
+      "expected_decision": "APPROVED",
+      "expected_risk_category": "LOW_RISK"
+    },
+    "21": {
+      "expected_default_prob": 0.1451232298162164,
+      "expected_default_pct": 14.51232298162164,
+      "expected_decision": "APPROVED",
+      "expected_risk_category": "LOW_RISK"
+    },
+    "26": {
+      "expected_default_prob": 0.16463160367325447,
+      "expected_default_pct": 16.463160367325447,
+      "expected_decision": "APPROVED",
+      "expected_risk_category": "LOW_RISK"
+    },
+    "31": {
+      "expected_default_prob": 0.1721720545547465,
+      "expected_default_pct": 17.217205455474648,
+      "expected_decision": "APPROVED",
+      "expected_risk_category": "LOW_RISK"
+    },
+    "36": {
+      "expected_default_prob": 0.1721720545547465,
+      "expected_default_pct": 17.217205455474648,
+      "expected_decision": "APPROVED",
+      "expected_risk_category": "LOW_RISK"
+    },
+    "42": {
+      "expected_default_prob": 0.28053445332606686,
+      "expected_default_pct": 28.053445332606685,
+      "expected_decision": "MANUAL_REVIEW",
+      "expected_risk_category": "MEDIUM_RISK"
+    },
+    "47": {
+      "expected_default_prob": 0.2809646926301357,
+      "expected_default_pct": 28.096469263013567,
+      "expected_decision": "MANUAL_REVIEW",
+      "expected_risk_category": "MEDIUM_RISK"
+    },
+    "52": {
+      "expected_default_prob": 0.28266298284134184,
+      "expected_default_pct": 28.266298284134184,
+      "expected_decision": "MANUAL_REVIEW",
+      "expected_risk_category": "MEDIUM_RISK"
+    },
+    "57": {
+      "expected_default_prob": 0.33549698883988077,
+      "expected_default_pct": 33.54969888398808,
+      "expected_decision": "MANUAL_REVIEW",
+      "expected_risk_category": "MEDIUM_RISK"
+    },
+    "63": {
+      "expected_default_prob": 0.34867800352624045,
+      "expected_default_pct": 34.867800352624045,
+      "expected_decision": "MANUAL_REVIEW",
+      "expected_risk_category": "MEDIUM_RISK"
+    },
+    "68": {
+      "expected_default_prob": 0.40251712777565574,
+      "expected_default_pct": 40.25171277756557,
+      "expected_decision": "MANUAL_REVIEW",
+      "expected_risk_category": "MEDIUM_RISK"
+    },
+    "73": {
+      "expected_default_prob": 0.6502216176340112,
+      "expected_default_pct": 65.02216176340112,
+      "expected_decision": "DENIED",
+      "expected_risk_category": "HIGH_RISK"
+    },
+    "78": {
+      "expected_default_prob": 0.6627920504143944,
+      "expected_default_pct": 66.27920504143944,
+      "expected_decision": "DENIED",
+      "expected_risk_category": "HIGH_RISK"
+    },
+    "84": {
+      "expected_default_prob": 0.6633885739849306,
+      "expected_default_pct": 66.33885739849306,
+      "expected_decision": "DENIED",
+      "expected_risk_category": "HIGH_RISK"
+    },
+    "89": {
+      "expected_default_prob": 0.7168123424520485,
+      "expected_default_pct": 71.68123424520485,
+      "expected_decision": "DENIED",
+      "expected_risk_category": "HIGH_RISK"
+    },
+    "94": {
+      "expected_default_prob": 0.8367515651713935,
+      "expected_default_pct": 83.67515651713934,
+      "expected_decision": "DENIED",
+      "expected_risk_category": "HIGH_RISK"
+    },
+    "100": {
+      "expected_default_prob": 0.8378887957888979,
+      "expected_default_pct": 83.78887957888979,
+      "expected_decision": "DENIED",
+      "expected_risk_category": "HIGH_RISK"
+    }
+  },
+  "generated_at": "2025-10-30T19:30:32",
+  "model_version": "5.0.0_regression"
+}
